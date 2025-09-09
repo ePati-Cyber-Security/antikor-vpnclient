@@ -1,1 +1,1 @@
-# antikor-vpnclient
+# Antikor VPN Client for antikor2 NGFW
